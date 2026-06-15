@@ -1,0 +1,6 @@
+{
+  "name": "KHAyr Foundation",
+  "description": "A non-profit organization dedicated to serving humanity, empowering lives, and building a brighter tomorrow in Somalia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
